@@ -8,11 +8,13 @@ A stats site for a professional dance league. It shows season standings, team pa
 
 ![Season comparison view](docs/screenshots/01-season-comparison.png)
 
+<!--
 ## Demo video (60-90 seconds)
 
 [Watch the demo](VIDEO-LINK-HERE)
 
 This is a recording of a local build. The site is not deployed.
+-->
 
 ## What you can see
 
