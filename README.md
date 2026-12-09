@@ -2,7 +2,7 @@
 
 A stats site for a professional dance league. It shows season standings, team pages and score trends, so fans can see how a team's results change across the whole season, not one event at a time.
 
-> **This is a showcase, not the source.** The code is private. This page has screenshots, a short demo video and notes on how it's built. I'm happy to walk through the project live.
+> **This is a showcase, not the source.** The code is private. This page has screenshots, a short demo video and notes on how it's built.
 
 > **About the data:** Everything shown here is fictional and generated for testing. The project is unaffiliated with and unendorsed by any real league, and it uses no real league data, names, logos or branding.
 
@@ -23,7 +23,7 @@ This is a recording of a local build. The site is not deployed.
 ![Team page](docs/screenshots/03-team-page.png)
 
 **What happened in a single performance?**
-![Performance page](docs/screenshots/04-performance-page.png)
+![Set page](docs/screenshots/04-set-page.png)
 
 **What does the whole season look like at a glance?**
 ![Home page](docs/screenshots/05-home.png)
