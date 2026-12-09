@@ -31,6 +31,7 @@ This is a recording of a local build. The site is not deployed.
 ![Home page](docs/screenshots/05-home.png)
 
 Charts are interactive (line, pie and boxplot) and include a mode for comparing teams and judging categories side by side.
+![Boxplots view](docs/screenshots/06-distribution.png)
 
 ## Why the numbers can be trusted
 
